@@ -1,2 +1,21 @@
-# smart-sms-spam-Classification
-A Machine Learning project that classifies SMS messages as Spam or Ham using TF-IDF Vectorization and the Naive Bayes algorithm with data preprocessing, visualization, and model evaluation.
+# Spam Email Classification-'MAIN FILE'
+
+## Objective
+Build a Machine Learning model to classify emails as Spam or Ham.
+
+## Dataset
+spam.csv
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Machine Learning
+
+## Files
+- Spam_Email_Classification.ipynb - ML model implementation
+- spam.csv - Dataset
+
+## How to Run
+Open the notebook in Google Colab and run all cells.
