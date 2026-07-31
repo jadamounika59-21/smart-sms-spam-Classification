@@ -1,4 +1,4 @@
-# Spam Email Classification-'MAIN FILE'
+# SMART_SMS_SPAM_DETECTION-'MAIN FILE'
 
 ## Objective
 Build a Machine Learning model to classify emails as Spam or Ham.
